@@ -1,5 +1,7 @@
 # WCONViewer
 
+[![PyPI](https://img.shields.io/pypi/v/WCONViewer)](https://pypi.org/project/WCONViewer/)
+
 Python based 2D viewer for [WCON](https://github.com/openworm/tracker-commons) (Worm tracker Commons Object Notation) files, the JSON based format for *C. elegans* tracking data. See [WCON_format.md](WCON_format.md) for a description of the format.
 
 WCONViewer shows the midline (and perimeter) of the worm as an animation, and can also plot the speed and body curvature of the worm.
